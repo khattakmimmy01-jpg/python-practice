@@ -1,0 +1,11 @@
+#u can add in tuple but its a unique first convert to list then perform then convert to tuple
+tup= ("orange","Mango","Grapes")
+mylist=list(tup)
+mylist.append(22)
+tup=tuple(mylist)
+print(tup)
+tup=("Nimra","IT",22)
+mylist=list(tup)
+mylist.append("Grapes")
+tup=tuple(mylist)
+print(tup)
